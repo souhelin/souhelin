@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Olá, eu sou a Helin! 👋
+# Olá, eu sou Helin! 👋
 
 **Desenvolvimento por hobby, curiosidade e vontade de aprender.**
 
@@ -12,9 +12,9 @@
 
 ---
 
-## 👩‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou uma pequena desenvolvedora que cria projetos por hobby. Gosto de experimentar ideias, aprender coisas novas e transformar curiosidade em código.
+Sou um desenvolvedor iniciante que cria projetos por hobby. Gosto de experimentar ideias, aprender coisas novas e transformar curiosidade em código.
 
 A inteligência artificial (IA) faz parte das ferramentas que utilizo como apoio durante o desenvolvimento. Não é meu trabalho: é algo de que gosto e que uso para estudar, testar possibilidades e construir meus projetos.
 
@@ -51,7 +51,7 @@ Se tiver interesse no que estou criando, acompanhe os repositórios e as atualiz
 
 ## 💬 Feedback
 
-Estou aberta a críticas construtivas, sugestões e ideias. Fique à vontade para compartilhar sua opinião ou apontar algo que possa melhorar.
+Estou aberto a críticas construtivas, sugestões e ideias. Fique à vontade para compartilhar sua opinião ou apontar algo que possa melhorar.
 
 **Ainda estou no começo. Cada projeto é uma oportunidade de aprender.** 🙂
 
