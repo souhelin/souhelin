@@ -1,20 +1,21 @@
-# Oi, sou Helin! 👋
+# Oi, sou helin por aqui 👋
 
-Sou um desenvolvedor iniciante e faço projetos por hobby mesmo.
+Sou um pequeno desenvolvedor apenas por hobby.
 
-Gosto de usar inteligência artificial (IA) nos meus projetos. Uso como uma ferramenta que me ajuda no desenvolvimento, mas isso não é meu trabalho. É só uma coisa que curto fazer.
+Eu uso a tecnologia que gosto nos meus projetos, que é a inteligência artificial (IA). Isso não é um trabalho, é só uma coisa que eu gosto de fazer mesmo.
 
-Por aqui você vai encontrar alguns projetos meus. Eles ainda têm bastante coisa para melhorar e estão em desenvolvimento. O principal é o [Snav Browser](https://github.com/souhelin/snav), um navegador para Android que estou criando aos poucos.
+### Vamos pro que interessa
 
-Se tiver interesse no que eu faço, pode acompanhar os projetos e ver como eles vão evoluindo.
+Bem, aqui vc vai ver os meus projetos. Eles são imperfeitos, mas tão em fase de desenvolvimento, tipo o **Snav Browser** que é o principal por enquanto.
 
-## Tecnologias que uso
+Se tiver interessado no que eu faço, pode acompanhar essa jornada de desenvolvimento por aqui.
 
-- Java (atualmente)
+### O que eu mexo atualmente:
+- Java (foco atual)
 - HTML
 - CSS
 - JavaScript
 
-Ainda estou aprendendo e testando bastante coisa.
+---
 
-Estou aberto a críticas e sugestões, então fique à vontade para deixar sua opinião. Ainda estou no começo 🙂
+Estou aberto a críticas e sugestões, fiquem à vontade. Ainda estou no começo 🙂
